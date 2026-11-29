@@ -126,12 +126,12 @@
 
   // Training (sample data)
   const TRAININGS = [
-    { d: '23', m: 'Jan 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Durban, South Africa', region: 'africa', format: 'In person · 3 days', seats: '20 seats' },
+    { d: '23', m: 'Jan 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Durban, South Africa', region: 'africa', format: 'In person · 4 days', seats: '20 seats' },
     { d: '13', m: 'Feb 2027', title: 'Developer Foundations', venue: 'Online (Zoom)', region: 'online', format: 'Online · 4 weekly sessions', seats: 'Open' },
-    { d: '06', m: 'Mar 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Kuala Lumpur, Malaysia', region: 'asia', format: 'In person · 2 days', seats: '30 seats' },
+    { d: '06', m: 'Mar 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Kuala Lumpur, Malaysia', region: 'asia', format: 'In person · 4 days', seats: '30 seats' },
     { d: '17', m: 'Apr 2027', title: 'Business Mentor Orientation', venue: 'Online (Zoom)', region: 'online', format: 'Online · 2 hours', seats: 'Open' },
     { d: '15', m: 'May 2027', title: 'Kingdom Business Bootcamp', venue: 'Location shared with members', region: 'silk', format: 'In person · 4 days', seats: 'By invitation', locked: true },
-    { d: '12', m: 'Jun 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Kampala, Uganda', region: 'africa', format: 'In person · 3 days', seats: '25 seats' },
+    { d: '12', m: 'Jun 2027', title: 'B4T Entrepreneurs Support Training (BEST)', venue: 'Kampala, Uganda', region: 'africa', format: 'In person · 4 days', seats: '25 seats' },
     { d: '07', m: 'Aug 2027', title: 'Investor Roundtable', venue: 'Kuala Lumpur, Malaysia', region: 'asia', format: 'In person · 1 day', seats: '15 seats' }
   ];
   const renderTraining = (f) => {
